@@ -1,0 +1,201 @@
+{
+  "username": "LuisK19",
+  "widgets": [
+    {
+      "widgetId": "header",
+      "name": "Header Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 90
+      },
+      "config": {
+        "accentColor": "#2F6BFF",
+        "lockAspectRatio": false,
+        "animationType": "typewriter",
+        "animationPreviewKey": 2,
+        "animationDuration": 2100,
+        "animationDelay": 0,
+        "animationEasing": "ease-out"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_1796775302759_0"
+    },
+    {
+      "widgetId": "terminal-info",
+      "name": "Terminal-info Widget",
+      "position": {
+        "x": 4,
+        "y": 114
+      },
+      "size": {
+        "width": 464,
+        "height": 272
+      },
+      "config": {
+        "showTitle": true,
+        "hideDecorations": false,
+        "hideBorder": false,
+        "headerColor": "#2F6BFF",
+        "showFollowing": false,
+        "showJoined": true,
+        "showStatus": false,
+        "showTimezone": false,
+        "showAchievements": false,
+        "showPronouns": false,
+        "showTwitter": false,
+        "showEmail": false,
+        "showOrgs": false,
+        "showGists": false,
+        "animationType": "typewriter",
+        "animationPreviewKey": 1,
+        "animationDuration": 2000
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_1796775302759_2"
+    },
+    {
+      "widgetId": "languages",
+      "name": "Languages Widget",
+      "position": {
+        "x": 20,
+        "y": 410
+      },
+      "size": {
+        "width": 760,
+        "height": 160
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 4,
+      "instanceId": "widget_1796775302759_3"
+    },
+    {
+      "widgetId": "tech-stack",
+      "name": "Tech-stack Widget",
+      "position": {
+        "x": 492,
+        "y": 114
+      },
+      "size": {
+        "width": 288,
+        "height": 264
+      },
+      "config": {
+        "selectedTechs": [
+          "js",
+          "ts",
+          "react",
+          "nextjs",
+          "nodejs",
+          "tailwind",
+          "postgres",
+          "git"
+        ],
+        "theme": "dark",
+        "perLine": 4
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1796775302759_5"
+    },
+    {
+      "instanceId": "widget_c4f040ee-cbca-4990-819f-1b84414a01dd",
+      "widgetId": "codeweb-showcase-cards",
+      "name": "Codeweb-showcase-cards Widget",
+      "position": {
+        "x": 0,
+        "y": 786
+      },
+      "size": {
+        "width": 800,
+        "height": 208
+      },
+      "config": {
+        "titleLine1": "Learning by building,",
+        "titleLine2": "improving by shipping",
+        "aboutTag": "about Me",
+        "card1Icon": "Puzzle",
+        "card1Text": "problem solving",
+        "card2Icon": "Palette",
+        "card2Text": "intentional ux/UI",
+        "leftGifUrl": "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWN6OXBxMGdjdWwyOXBtOGJkMThscHFtcWRwcW0xM2Vodm4wenFldCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/U8wCBLhkjNknS/giphy.gif",
+        "textColor": "#ffffff",
+        "borderColor": "#2F6BFF",
+        "showTitle": false,
+        "card2GifUrl": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDdmaTFtYzd3MDY5aTA4MHg4NGdrY2Jjc21yYTl0N3U1cHZvYWl3byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/j3OL6mSc2FeV0UHMDg/giphy.gif",
+        "card1GifUrl": "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTl3OGpmcGF4b3g2dTUxdHd6YjJiZ2g4cXdrdDh6d20xano4MHh6NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/uHoLdWb1B0paP6X5Ux/giphy.gif"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8
+    },
+    {
+      "instanceId": "widget_aa3770a0-3793-4947-b708-fd114e0b428b",
+      "widgetId": "minecraft-achievement",
+      "name": "Minecraft-achievement Widget",
+      "position": {
+        "x": 204,
+        "y": 1026
+      },
+      "size": {
+        "width": 392,
+        "height": 96
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 12
+    },
+    {
+      "instanceId": "widget_40c81190-6d86-407c-a537-7113c41b0eee",
+      "widgetId": "contribution-snake",
+      "name": "Contribution-snake Widget",
+      "position": {
+        "x": 0,
+        "y": 572
+      },
+      "size": {
+        "width": 800,
+        "height": 176
+      },
+      "config": {
+        "animationType": "typewriter",
+        "animationPreviewKey": 1,
+        "borderColor": "github-auto",
+        "theme": "ocean",
+        "branch": "output"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 13
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#060606",
+    "textColor": "#e5e5e5",
+    "accentColor": "#2F6BFF",
+    "borderColor": "#252525",
+    "fontFamily": "Plus Jakarta Sans",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "native",
+    "transparentBackground": false
+  },
+  "templateId": "cyberpunk",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1796779048821_ildmp",
+    "updatedAt": "2026-12-09T01:17:31.638Z"
+  }
+}
